@@ -11,7 +11,7 @@ dependencies:
   sqlite_async:
     git:
       url: https://github.com/friebetill/sqlite-async-fork.git
-      ref: f3c807b3a345b942d74ed12aff835a5da703ab29
+      ref: 4050890dd3e216ddbaeb938c71fb263ab7fbb92e
       path: packages/sqlite_async
   # We implement a database controller, which is an interface of sqlite3_web.
   sqlite3_web: ^0.4.0
