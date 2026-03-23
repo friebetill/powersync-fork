@@ -12,7 +12,8 @@ dependencies:
     sdk: flutter
 
   sqlite3_flutter_libs: ^0.5.39
-  powersync_core: ^1.8.0
+  powersync_core:
+    path: ../powersync_core
   powersync_flutter_libs: ^0.4.15+1
   collection: ^1.17.0
 

@@ -8,7 +8,11 @@ environment:
   sdk: ^3.4.3
 
 dependencies:
-  sqlite_async: ^0.13.0
+  sqlite_async:
+    git:
+      url: https://github.com/friebetill/sqlite-async-fork.git
+      ref: f3c807b3a345b942d74ed12aff835a5da703ab29
+      path: packages/sqlite_async
   # We implement a database controller, which is an interface of sqlite3_web.
   sqlite3_web: ^0.4.0
   meta: ^1.0.0
